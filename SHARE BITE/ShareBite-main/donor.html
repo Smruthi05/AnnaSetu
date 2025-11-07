@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShareBite | Donor Portal</title>
+  <link rel="stylesheet" href="donor.css" />
+</head>
+<body class="donor-page">
+
+  <header>
+    <h1>🍴 ShareBite - Donor Portal</h1>
+    <p>Verify yourself and share the joy of food 💚</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Step 1: Verification -->
+    <div id="verifySection">
+      <h2>🔐 Donor Verification</h2>
+
+      <label>👤 Name:</label>
+      <input type="text" id="donorName" placeholder="Enter your name" required>
+
+      <label>📧 Email:</label>
+      <input type="email" id="donorEmail" placeholder="Enter your email" required>
+
+      <label>📞 Contact Number:</label>
+      <input type="tel" id="donorPhone" placeholder="Enter your phone number" pattern="[0-9]{10}" maxlength="10" required>
+
+      <button id="verifyBtn" class="btn">Verify Me</button>
+    </div>
+
+    <!-- Step 2: Action Buttons -->
+    <div id="actionSection" style="display:none;">
+      <h2>Welcome, <span id="donorDisplayName"></span> 👋</h2>
+      <p>Select what you’d like to do today:</p>
+      <div class="button-group">
+        <button id="donateBtn" class="btn-primary">🍱 Donate Food</button>
+        <button id="viewDonationsBtn" class="btn-secondary">📦 View My Donations</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Donation Form -->
+    <form id="donationForm" style="display:none;">
+      <h2>🥘 Food Details</h2>
+
+      <label>📍 Location:</label>
+      <input type="text" id="location" placeholder="City or Area" required>
+
+      <label>🏠 Address:</label>
+      <input type="text" id="address" placeholder="Full Address" required>
+
+      <label>🌐 Google Maps URL:</label>
+      <div class="map-input">
+        <input type="url" id="mapUrl" placeholder="Auto-filled or paste manually">
+        <button type="button" id="getLocationBtn" class="btn-small">📍 Use My Location</button>
+      </div>
+
+      <label>⏰ Time Food Prepared:</label>
+      <input type="time" id="timePrepared" required>
+
+      <label>👥 Quantity (serves how many people):</label>
+      <input type="number" id="quantity" min="1" placeholder="e.g. 10" required>
+
+      <label>🍛 Type of Food:</label>
+      <select id="foodType" required>
+        <option value="" disabled selected>Select type</option>
+        <option value="Vegetarian">Vegetarian</option>
+        <option value="Non-Vegetarian">Non-Vegetarian</option>
+        <option value="Vegan">Vegan</option>
+      </select>
+
+      <label>📸 Upload Food Image (optional):</label>
+      <input type="file" id="foodImage" accept="image/*">
+
+      <div class="button-group">
+        <button type="submit" class="btn-primary">Submit Donation</button>
+        <button type="button" id="backBtn" class="btn-secondary">⬅ Back</button>
+      </div>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 ShareBite | Connecting Donors & NGOs with Care 💚</p>
+  </footer>
+
+  
+  <!-- ✅ Use your existing script.js -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
